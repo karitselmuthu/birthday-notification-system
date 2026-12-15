@@ -1,4 +1,5 @@
 # Birthday Notification System
+[![Top language](https://img.shields.io/github/languages/top/karitselmuthu/birthday-notification-system?style=flat-square)](https://github.com/karitselmuthu/birthday-notification-system/languages)
 
 An automated system that reads birthday information from an Excel spreadsheet and sends personalized email notifications via Gmail on the appropriate dates.
 
